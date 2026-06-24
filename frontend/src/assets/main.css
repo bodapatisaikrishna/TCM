@@ -1,0 +1,26 @@
+@import './base.css';
+
+html {
+  scroll-behavior: smooth;
+}
+
+#app {
+  width: 100%;
+  margin: 0 auto;
+  font-weight: normal;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: var(--vt-c-indigo-dark);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: var(--vt-c-primary-bg);
+    border-radius: 4px;
+  }
+}

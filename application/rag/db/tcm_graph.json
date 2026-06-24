@@ -1,0 +1,894 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "Red Tongue",
+      "type": "Symptom",
+      "id": "hongshe"
+    },
+    {
+      "label": "Heat Syndrome / Yin Deficiency",
+      "type": "Pattern",
+      "id": "heat_syndrome___yin_deficiency"
+    },
+    {
+      "label": "Purple Tongue",
+      "type": "Symptom",
+      "id": "zishe"
+    },
+    {
+      "label": "Blood Stasis / Severe Cold",
+      "type": "Pattern",
+      "id": "blood_stasis___severe_cold"
+    },
+    {
+      "label": "Swollen Tongue",
+      "type": "Symptom",
+      "id": "pangdashe"
+    },
+    {
+      "label": "Spleen Qi Deficiency / Fluid Retention",
+      "type": "Pattern",
+      "id": "spleen_qi_deficiency___fluid_retention"
+    },
+    {
+      "label": "Tooth-marked Tongue",
+      "type": "Symptom",
+      "id": "chihenshe"
+    },
+    {
+      "label": "Spleen Qi Deficiency / Poor Fluid Metabolism",
+      "type": "Pattern",
+      "id": "spleen_qi_deficiency___poor_fluid_metabolism"
+    },
+    {
+      "label": "Cracked Tongue",
+      "type": "Symptom",
+      "id": "liewenshe"
+    },
+    {
+      "label": "Yin Deficiency / Fluid Depletion",
+      "type": "Pattern",
+      "id": "yin_deficiency___fluid_depletion"
+    },
+    {
+      "label": "Red Spots/Prickles",
+      "type": "Symptom",
+      "id": "hongdianshe"
+    },
+    {
+      "label": "Heat Toxins / Blood Heat",
+      "type": "Pattern",
+      "id": "heat_toxins___blood_heat"
+    },
+    {
+      "label": "Thin/Skinny Tongue",
+      "type": "Symptom",
+      "id": "shoushe"
+    },
+    {
+      "label": "Qi and Blood Deficiency / Yin Deficiency",
+      "type": "Pattern",
+      "id": "qi_and_blood_deficiency___yin_deficiency"
+    },
+    {
+      "label": "White Coating",
+      "type": "Symptom",
+      "id": "baitaishe"
+    },
+    {
+      "label": "Cold Syndrome",
+      "type": "Pattern",
+      "id": "cold_syndrome"
+    },
+    {
+      "label": "Yellow Coating",
+      "type": "Symptom",
+      "id": "huangtaishe"
+    },
+    {
+      "label": "Heat Syndrome",
+      "type": "Pattern",
+      "id": "heat_syndrome"
+    },
+    {
+      "label": "Black Coating",
+      "type": "Symptom",
+      "id": "heitaishe"
+    },
+    {
+      "label": "Extreme Heat or Extreme Cold",
+      "type": "Pattern",
+      "id": "extreme_heat_or_extreme_cold"
+    },
+    {
+      "label": "Slippery/Wet Coating",
+      "type": "Symptom",
+      "id": "huataishe"
+    },
+    {
+      "label": "Dampness Accumulation / Cold",
+      "type": "Pattern",
+      "id": "dampness_accumulation___cold"
+    },
+    {
+      "label": "Heart/Lung Protrusion",
+      "type": "Symptom",
+      "id": "xinfeitu"
+    },
+    {
+      "label": "Heart/Lung Fire or Phlegm",
+      "type": "Pattern",
+      "id": "heart_lung_fire_or_phlegm"
+    },
+    {
+      "label": "Heart/Lung Depression",
+      "type": "Symptom",
+      "id": "xinfeiao"
+    },
+    {
+      "label": "Heart/Lung Qi/Yin Deficiency",
+      "type": "Pattern",
+      "id": "heart_lung_qi_yin_deficiency"
+    },
+    {
+      "label": "Spleen/Stomach Depression",
+      "type": "Symptom",
+      "id": "piweiao"
+    },
+    {
+      "label": "Spleen/Stomach Weakness",
+      "type": "Pattern",
+      "id": "spleen_stomach_weakness"
+    },
+    {
+      "label": "Liver/GB Protrusion",
+      "type": "Symptom",
+      "id": "gandantu"
+    },
+    {
+      "label": "Liver Fire / Damp-Heat",
+      "type": "Pattern",
+      "id": "liver_fire___damp-heat"
+    },
+    {
+      "label": "Liver/GB Depression",
+      "type": "Symptom",
+      "id": "gandanao"
+    },
+    {
+      "label": "Liver Blood Deficiency",
+      "type": "Pattern",
+      "id": "liver_blood_deficiency"
+    },
+    {
+      "label": "Kidney Depression",
+      "type": "Symptom",
+      "id": "shenquao"
+    },
+    {
+      "label": "Kidney Essence/Yang Deficiency",
+      "type": "Pattern",
+      "id": "kidney_essence_yang_deficiency"
+    },
+    {
+      "label": "Kidney Protrusion",
+      "type": "Symptom",
+      "id": "shenqutu"
+    },
+    {
+      "label": "Kidney Damp-Heat / Lower Jiao Dampness",
+      "type": "Pattern",
+      "id": "kidney_damp-heat___lower_jiao_dampness"
+    },
+    {
+      "label": "Heat Syndrome / Yin Deficiency",
+      "type": "Pattern",
+      "id": "Heat Syndrome / Yin Deficiency"
+    },
+    {
+      "label": "Nourish Yin, Clear Heat (e.g., Liu Wei Di Huang Wan, Mung Beans)",
+      "type": "Treatment",
+      "id": "nourish_yin_clear_heat_e.g._liu_wei_di_huang_wan_mung_beans"
+    },
+    {
+      "label": "Blood Stasis",
+      "type": "Pattern",
+      "id": "Blood Stasis / Severe Cold"
+    },
+    {
+      "label": "Promote Blood Circulation (e.g., Xue Fu Zhu Yu Tang, Hawthorn)",
+      "type": "Treatment",
+      "id": "promote_blood_circulation_e.g._xue_fu_zhu_yu_tang_hawthorn"
+    },
+    {
+      "label": "Spleen Qi Deficiency",
+      "type": "Pattern",
+      "id": "Spleen Qi Deficiency / Fluid Retention"
+    },
+    {
+      "label": "Strengthen Spleen, Drain Dampness (e.g., Si Jun Zi Tang, Yam)",
+      "type": "Treatment",
+      "id": "strengthen_spleen_drain_dampness_e.g._si_jun_zi_tang_yam"
+    },
+    {
+      "label": "Spleen Qi Deficiency",
+      "type": "Pattern",
+      "id": "Spleen Qi Deficiency / Poor Fluid Metabolism"
+    },
+    {
+      "label": "Yin Deficiency",
+      "type": "Pattern",
+      "id": "Yin Deficiency / Fluid Depletion"
+    },
+    {
+      "label": "Nourish Yin (e.g., Mai Men Dong Tang, Pear)",
+      "type": "Treatment",
+      "id": "nourish_yin_e.g._mai_men_dong_tang_pear"
+    },
+    {
+      "label": "Blood Heat",
+      "type": "Pattern",
+      "id": "Heat Toxins / Blood Heat"
+    },
+    {
+      "label": "Cool Blood, Clear Toxins (e.g., Xi Jiao Di Huang Tang)",
+      "type": "Treatment",
+      "id": "cool_blood_clear_toxins_e.g._xi_jiao_di_huang_tang"
+    },
+    {
+      "label": "Deficiency",
+      "type": "Pattern",
+      "id": "Qi and Blood Deficiency / Yin Deficiency"
+    },
+    {
+      "label": "Tonify Qi and Blood (e.g., Ba Zhen Tang)",
+      "type": "Treatment",
+      "id": "tonify_qi_and_blood_e.g._ba_zhen_tang"
+    },
+    {
+      "label": "Cold Syndrome",
+      "type": "Pattern",
+      "id": "Cold Syndrome"
+    },
+    {
+      "label": "Warm the Middle (e.g., Li Zhong Wan, Ginger)",
+      "type": "Treatment",
+      "id": "warm_the_middle_e.g._li_zhong_wan_ginger"
+    },
+    {
+      "label": "Heat Syndrome",
+      "type": "Pattern",
+      "id": "Heat Syndrome"
+    },
+    {
+      "label": "Clear Heat (e.g., Huang Lian Jie Du Tang)",
+      "type": "Treatment",
+      "id": "clear_heat_e.g._huang_lian_jie_du_tang"
+    },
+    {
+      "label": "Extreme Conditions",
+      "type": "Pattern",
+      "id": "Extreme Heat or Extreme Cold"
+    },
+    {
+      "label": "Professional Medical Emergency Care",
+      "type": "Treatment",
+      "id": "professional_medical_emergency_care"
+    },
+    {
+      "label": "Dampness",
+      "type": "Pattern",
+      "id": "Dampness Accumulation / Cold"
+    },
+    {
+      "label": "Resolve Dampness (e.g., Ping Wei San, Barley)",
+      "type": "Treatment",
+      "id": "resolve_dampness_e.g._ping_wei_san_barley"
+    },
+    {
+      "label": "Heart/Lung Fire",
+      "type": "Pattern",
+      "id": "Heart/Lung Fire or Phlegm"
+    },
+    {
+      "label": "Clear Heart Fire, Transform Phlegm",
+      "type": "Treatment",
+      "id": "clear_heart_fire_transform_phlegm"
+    },
+    {
+      "label": "Heart/Lung Deficiency",
+      "type": "Pattern",
+      "id": "Heart/Lung Qi/Yin Deficiency"
+    },
+    {
+      "label": "Nourish Heart and Lung",
+      "type": "Treatment",
+      "id": "nourish_heart_and_lung"
+    },
+    {
+      "label": "Spleen/Stomach Weakness",
+      "type": "Pattern",
+      "id": "Spleen/Stomach Weakness"
+    },
+    {
+      "label": "Tonify Middle Jiao",
+      "type": "Treatment",
+      "id": "tonify_middle_jiao"
+    },
+    {
+      "label": "Liver Fire",
+      "type": "Pattern",
+      "id": "Liver Fire / Damp-Heat"
+    },
+    {
+      "label": "Clear Liver Fire, Drain Damp-Heat",
+      "type": "Treatment",
+      "id": "clear_liver_fire_drain_damp-heat"
+    },
+    {
+      "label": "Liver Blood Deficiency",
+      "type": "Pattern",
+      "id": "Liver Blood Deficiency"
+    },
+    {
+      "label": "Nourish Liver Blood",
+      "type": "Treatment",
+      "id": "nourish_liver_blood"
+    },
+    {
+      "label": "Kidney Deficiency",
+      "type": "Pattern",
+      "id": "Kidney Essence/Yang Deficiency"
+    },
+    {
+      "label": "Tonify Kidney Yang/Essence",
+      "type": "Treatment",
+      "id": "tonify_kidney_yang_essence"
+    },
+    {
+      "label": "Lower Jiao Damp-Heat",
+      "type": "Pattern",
+      "id": "Kidney Damp-Heat / Lower Jiao Dampness"
+    },
+    {
+      "label": "Clear Lower Jiao Damp-Heat",
+      "type": "Treatment",
+      "id": "clear_lower_jiao_damp-heat"
+    },
+    {
+      "label": "Swollen + Tooth-marked Tongue",
+      "type": "Pattern",
+      "id": "compound_swollen_toothmark"
+    },
+    {
+      "label": "Severe Spleen Qi Deficiency with Dampness",
+      "type": "Pattern",
+      "id": "severe_spleen_qi_deficiency_with_dampness"
+    },
+    {
+      "label": "Severe Spleen Deficiency",
+      "type": "Pattern",
+      "id": "Severe Spleen Qi Deficiency with Dampness"
+    },
+    {
+      "label": "Shen Ling Bai Zhu San (Ginseng, Poria, Atractylodes). Diet: barley, yam, lotus seed. Avoid cold/raw/greasy foods.",
+      "type": "Treatment",
+      "id": "shen_ling_bai_zhu_san_ginseng_poria_atractylodes._diet:_barley_yam_lotus_seed._avoid_cold_raw_greasy_foods."
+    },
+    {
+      "label": "Tooth-marked + Yellow Coating",
+      "type": "Pattern",
+      "id": "compound_toothmark_yellow"
+    },
+    {
+      "label": "Spleen Deficiency with Damp-Heat",
+      "type": "Pattern",
+      "id": "spleen_deficiency_with_damp-heat"
+    },
+    {
+      "label": "Spleen Damp-Heat",
+      "type": "Pattern",
+      "id": "Spleen Deficiency with Damp-Heat"
+    },
+    {
+      "label": "Lian Po Yin first (clear Damp-Heat), then Si Jun Zi Tang (strengthen Spleen). Diet: bitter melon, barley water. Avoid sweets/alcohol.",
+      "type": "Treatment",
+      "id": "lian_po_yin_first_clear_damp-heat_then_si_jun_zi_tang_strengthen_spleen._diet:_bitter_melon_barley_water._avoid_sweets_alcohol."
+    },
+    {
+      "label": "Red + Cracked Tongue",
+      "type": "Pattern",
+      "id": "compound_red_cracked"
+    },
+    {
+      "label": "Advanced Yin Deficiency with Heat",
+      "type": "Pattern",
+      "id": "advanced_yin_deficiency_with_heat"
+    },
+    {
+      "label": "Advanced Yin Deficiency",
+      "type": "Pattern",
+      "id": "Advanced Yin Deficiency with Heat"
+    },
+    {
+      "label": "Zeng Ye Tang + Liu Wei Di Huang Wan. Diet: pear, tremella soup, sesame, tofu. Hydrate frequently. Avoid spicy/fried foods.",
+      "type": "Treatment",
+      "id": "zeng_ye_tang_+_liu_wei_di_huang_wan._diet:_pear_tremella_soup_sesame_tofu._hydrate_frequently._avoid_spicy_fried_foods."
+    },
+    {
+      "label": "Purple Tongue + White Coating",
+      "type": "Pattern",
+      "id": "compound_purple_white"
+    },
+    {
+      "label": "Blood Stasis with Cold Congealing",
+      "type": "Pattern",
+      "id": "blood_stasis_with_cold_congealing"
+    },
+    {
+      "label": "Cold Blood Stasis",
+      "type": "Pattern",
+      "id": "Blood Stasis with Cold Congealing"
+    },
+    {
+      "label": "Dang Gui Si Ni Tang. Diet: warm ginger food, cinnamon. Warm foot soaks. Avoid all cold/raw foods.",
+      "type": "Treatment",
+      "id": "dang_gui_si_ni_tang._diet:_warm_ginger_food_cinnamon._warm_foot_soaks._avoid_all_cold_raw_foods."
+    },
+    {
+      "label": "Red Spots + Yellow Coating",
+      "type": "Pattern",
+      "id": "compound_redspots_yellow"
+    },
+    {
+      "label": "Heat Toxins with Damp-Heat",
+      "type": "Pattern",
+      "id": "heat_toxins_with_damp-heat"
+    },
+    {
+      "label": "Toxic Damp-Heat",
+      "type": "Pattern",
+      "id": "Heat Toxins with Damp-Heat"
+    },
+    {
+      "label": "Wu Wei Xiao Du Yin. Diet: dandelion tea, green bean soup. Avoid alcohol, fried food, red meat entirely.",
+      "type": "Treatment",
+      "id": "wu_wei_xiao_du_yin._diet:_dandelion_tea_green_bean_soup._avoid_alcohol_fried_food_red_meat_entirely."
+    },
+    {
+      "label": "Mung bean soup, pear juice, chrysanthemum tea, watermelon, cucumber, lotus root. AVOID: spicy food, alcohol, fried food, lamb, coffee.",
+      "type": "Pattern",
+      "id": "mung_bean_soup_pear_juice_chrysanthemum_tea_watermelon_cucumber_lotus_root._avoid:_spicy_food_alcohol_fried_food_lamb_coffee."
+    },
+    {
+      "label": "Hawthorn berry tea, turmeric, safflower, dark leafy greens, beets. AVOID: cold raw food, ice water, excessive dairy.",
+      "type": "Pattern",
+      "id": "hawthorn_berry_tea_turmeric_safflower_dark_leafy_greens_beets._avoid:_cold_raw_food_ice_water_excessive_dairy."
+    },
+    {
+      "label": "Barley water, yam, pumpkin, ginger tea, lotus seed, congee with red dates. AVOID: cold/greasy/sweet foods, excessive dairy.",
+      "type": "Pattern",
+      "id": "barley_water_yam_pumpkin_ginger_tea_lotus_seed_congee_with_red_dates._avoid:_cold_greasy_sweet_foods_excessive_dairy."
+    },
+    {
+      "label": "Pear, lily bulb, tremella soup, honey water, sesame, avocado. Hydrate often. AVOID: excessive exercise, spicy food, caffeine.",
+      "type": "Pattern",
+      "id": "pear_lily_bulb_tremella_soup_honey_water_sesame_avocado._hydrate_often._avoid:_excessive_exercise_spicy_food_caffeine."
+    },
+    {
+      "label": "Ginger tea, cinnamon, warm lamb stew, pepper, warm soups. AVOID: cold drinks, ice cream, raw salads. Keep abdomen warm.",
+      "type": "Pattern",
+      "id": "ginger_tea_cinnamon_warm_lamb_stew_pepper_warm_soups._avoid:_cold_drinks_ice_cream_raw_salads._keep_abdomen_warm."
+    },
+    {
+      "label": "Bitter gourd, barley water, chrysanthemum tea, green vegetables, mung bean soup. AVOID: alcohol, greasy fried food, sweets.",
+      "type": "Pattern",
+      "id": "bitter_gourd_barley_water_chrysanthemum_tea_green_vegetables_mung_bean_soup._avoid:_alcohol_greasy_fried_food_sweets."
+    },
+    {
+      "label": "Barley, Job's tears, corn silk tea, adzuki beans, cardamom, fennel. AVOID: dairy, sugar, wheat, cold raw food. Exercise is critical.",
+      "type": "Pattern",
+      "id": "barley_job's_tears_corn_silk_tea_adzuki_beans_cardamom_fennel._avoid:_dairy_sugar_wheat_cold_raw_food._exercise_is_critical."
+    },
+    {
+      "label": "Systemic inflammation, dehydration, fever, hyperthyroidism, vitamin B12/iron deficiency (glossitis)",
+      "type": "Pattern",
+      "id": "systemic_inflammation_dehydration_fever_hyperthyroidism_vitamin_b12_iron_deficiency_glossitis"
+    },
+    {
+      "label": "Poor peripheral circulation, Raynaud's phenomenon, cardiovascular disease risk, chronic pain, post-surgical recovery",
+      "type": "Pattern",
+      "id": "poor_peripheral_circulation_raynaud's_phenomenon_cardiovascular_disease_risk_chronic_pain_post-surgical_recovery"
+    },
+    {
+      "label": "Hypothyroidism, food allergies, malabsorption, protein deficiency, congestive conditions",
+      "type": "Pattern",
+      "id": "hypothyroidism_food_allergies_malabsorption_protein_deficiency_congestive_conditions"
+    },
+    {
+      "label": "Chronic fatigue syndrome, IBS, bloating, possible sleep apnea, thyroid dysfunction",
+      "type": "Pattern",
+      "id": "chronic_fatigue_syndrome_ibs_bloating_possible_sleep_apnea_thyroid_dysfunction"
+    },
+    {
+      "label": "Chronic dehydration, Sjogren's syndrome, geographic tongue, B-vitamin deficiency, diabetes mellitus",
+      "type": "Pattern",
+      "id": "chronic_dehydration_sjogren's_syndrome_geographic_tongue_b-vitamin_deficiency_diabetes_mellitus"
+    },
+    {
+      "label": "Acute infection, inflammatory conditions, allergic reactions, autoimmune flares",
+      "type": "Pattern",
+      "id": "acute_infection_inflammatory_conditions_allergic_reactions_autoimmune_flares"
+    },
+    {
+      "label": "MEDICAL EMERGENCY: Severe dehydration, sepsis, end-stage organ disease, critical illness. Seek professional care immediately.",
+      "type": "Pattern",
+      "id": "medical_emergency:_severe_dehydration_sepsis_end-stage_organ_disease_critical_illness._seek_professional_care_immediately."
+    },
+    {
+      "label": "Liver/gallbladder dysfunction, hepatitis, cholecystitis, hypertension, migraine",
+      "type": "Pattern",
+      "id": "liver_gallbladder_dysfunction_hepatitis_cholecystitis_hypertension_migraine"
+    },
+    {
+      "label": "Adrenal fatigue, chronic kidney disease, osteoporosis, hormonal imbalance, premature aging",
+      "type": "Pattern",
+      "id": "adrenal_fatigue_chronic_kidney_disease_osteoporosis_hormonal_imbalance_premature_aging"
+    },
+    {
+      "label": "KI-3 (Taixi), SP-6 (Sanyinjiao), LI-11 (Quchi) — for clearing heat and nourishing Yin",
+      "type": "Pattern",
+      "id": "ki-3_taixi_sp-6_sanyinjiao_li-11_quchi_—_for_clearing_heat_and_nourishing_yin"
+    },
+    {
+      "label": "SP-10 (Xuehai), LV-3 (Taichong), PC-6 (Neiguan) — for promoting blood circulation",
+      "type": "Pattern",
+      "id": "sp-10_xuehai_lv-3_taichong_pc-6_neiguan_—_for_promoting_blood_circulation"
+    },
+    {
+      "label": "ST-36 (Zusanli), SP-6 (Sanyinjiao), CV-6 (Qihai) — for strengthening Spleen Qi",
+      "type": "Pattern",
+      "id": "st-36_zusanli_sp-6_sanyinjiao_cv-6_qihai_—_for_strengthening_spleen_qi"
+    },
+    {
+      "label": "CV-4 (Guanyuan), ST-36 (Zusanli), GV-4 (Mingmen) — for warming Yang energy",
+      "type": "Pattern",
+      "id": "cv-4_guanyuan_st-36_zusanli_gv-4_mingmen_—_for_warming_yang_energy"
+    }
+  ],
+  "links": [
+    {
+      "relation": "INDICATES",
+      "source": "hongshe",
+      "target": "heat_syndrome___yin_deficiency"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "zishe",
+      "target": "blood_stasis___severe_cold"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "pangdashe",
+      "target": "spleen_qi_deficiency___fluid_retention"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "chihenshe",
+      "target": "spleen_qi_deficiency___poor_fluid_metabolism"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "liewenshe",
+      "target": "yin_deficiency___fluid_depletion"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "hongdianshe",
+      "target": "heat_toxins___blood_heat"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "shoushe",
+      "target": "qi_and_blood_deficiency___yin_deficiency"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "baitaishe",
+      "target": "cold_syndrome"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "huangtaishe",
+      "target": "heat_syndrome"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "heitaishe",
+      "target": "extreme_heat_or_extreme_cold"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "huataishe",
+      "target": "dampness_accumulation___cold"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "xinfeitu",
+      "target": "heart_lung_fire_or_phlegm"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "xinfeiao",
+      "target": "heart_lung_qi_yin_deficiency"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "piweiao",
+      "target": "spleen_stomach_weakness"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "gandantu",
+      "target": "liver_fire___damp-heat"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "gandanao",
+      "target": "liver_blood_deficiency"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "shenquao",
+      "target": "kidney_essence_yang_deficiency"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "shenqutu",
+      "target": "kidney_damp-heat___lower_jiao_dampness"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Heat Syndrome / Yin Deficiency",
+      "target": "nourish_yin_clear_heat_e.g._liu_wei_di_huang_wan_mung_beans"
+    },
+    {
+      "relation": "DIET_THERAPY",
+      "source": "Heat Syndrome / Yin Deficiency",
+      "target": "mung_bean_soup_pear_juice_chrysanthemum_tea_watermelon_cucumber_lotus_root._avoid:_spicy_food_alcohol_fried_food_lamb_coffee."
+    },
+    {
+      "relation": "WESTERN_CORRELATE",
+      "source": "Heat Syndrome / Yin Deficiency",
+      "target": "systemic_inflammation_dehydration_fever_hyperthyroidism_vitamin_b12_iron_deficiency_glossitis"
+    },
+    {
+      "relation": "ACUPRESSURE",
+      "source": "Heat Syndrome / Yin Deficiency",
+      "target": "ki-3_taixi_sp-6_sanyinjiao_li-11_quchi_—_for_clearing_heat_and_nourishing_yin"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Blood Stasis / Severe Cold",
+      "target": "promote_blood_circulation_e.g._xue_fu_zhu_yu_tang_hawthorn"
+    },
+    {
+      "relation": "DIET_THERAPY",
+      "source": "Blood Stasis / Severe Cold",
+      "target": "hawthorn_berry_tea_turmeric_safflower_dark_leafy_greens_beets._avoid:_cold_raw_food_ice_water_excessive_dairy."
+    },
+    {
+      "relation": "WESTERN_CORRELATE",
+      "source": "Blood Stasis / Severe Cold",
+      "target": "poor_peripheral_circulation_raynaud's_phenomenon_cardiovascular_disease_risk_chronic_pain_post-surgical_recovery"
+    },
+    {
+      "relation": "ACUPRESSURE",
+      "source": "Blood Stasis / Severe Cold",
+      "target": "sp-10_xuehai_lv-3_taichong_pc-6_neiguan_—_for_promoting_blood_circulation"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Spleen Qi Deficiency / Fluid Retention",
+      "target": "strengthen_spleen_drain_dampness_e.g._si_jun_zi_tang_yam"
+    },
+    {
+      "relation": "DIET_THERAPY",
+      "source": "Spleen Qi Deficiency / Fluid Retention",
+      "target": "barley_water_yam_pumpkin_ginger_tea_lotus_seed_congee_with_red_dates._avoid:_cold_greasy_sweet_foods_excessive_dairy."
+    },
+    {
+      "relation": "WESTERN_CORRELATE",
+      "source": "Spleen Qi Deficiency / Fluid Retention",
+      "target": "hypothyroidism_food_allergies_malabsorption_protein_deficiency_congestive_conditions"
+    },
+    {
+      "relation": "ACUPRESSURE",
+      "source": "Spleen Qi Deficiency / Fluid Retention",
+      "target": "st-36_zusanli_sp-6_sanyinjiao_cv-6_qihai_—_for_strengthening_spleen_qi"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Spleen Qi Deficiency / Poor Fluid Metabolism",
+      "target": "strengthen_spleen_drain_dampness_e.g._si_jun_zi_tang_yam"
+    },
+    {
+      "relation": "WESTERN_CORRELATE",
+      "source": "Spleen Qi Deficiency / Poor Fluid Metabolism",
+      "target": "chronic_fatigue_syndrome_ibs_bloating_possible_sleep_apnea_thyroid_dysfunction"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Yin Deficiency / Fluid Depletion",
+      "target": "nourish_yin_e.g._mai_men_dong_tang_pear"
+    },
+    {
+      "relation": "DIET_THERAPY",
+      "source": "Yin Deficiency / Fluid Depletion",
+      "target": "pear_lily_bulb_tremella_soup_honey_water_sesame_avocado._hydrate_often._avoid:_excessive_exercise_spicy_food_caffeine."
+    },
+    {
+      "relation": "WESTERN_CORRELATE",
+      "source": "Yin Deficiency / Fluid Depletion",
+      "target": "chronic_dehydration_sjogren's_syndrome_geographic_tongue_b-vitamin_deficiency_diabetes_mellitus"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Heat Toxins / Blood Heat",
+      "target": "cool_blood_clear_toxins_e.g._xi_jiao_di_huang_tang"
+    },
+    {
+      "relation": "WESTERN_CORRELATE",
+      "source": "Heat Toxins / Blood Heat",
+      "target": "acute_infection_inflammatory_conditions_allergic_reactions_autoimmune_flares"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Qi and Blood Deficiency / Yin Deficiency",
+      "target": "tonify_qi_and_blood_e.g._ba_zhen_tang"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Cold Syndrome",
+      "target": "warm_the_middle_e.g._li_zhong_wan_ginger"
+    },
+    {
+      "relation": "DIET_THERAPY",
+      "source": "Cold Syndrome",
+      "target": "ginger_tea_cinnamon_warm_lamb_stew_pepper_warm_soups._avoid:_cold_drinks_ice_cream_raw_salads._keep_abdomen_warm."
+    },
+    {
+      "relation": "ACUPRESSURE",
+      "source": "Cold Syndrome",
+      "target": "cv-4_guanyuan_st-36_zusanli_gv-4_mingmen_—_for_warming_yang_energy"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Heat Syndrome",
+      "target": "clear_heat_e.g._huang_lian_jie_du_tang"
+    },
+    {
+      "relation": "DIET_THERAPY",
+      "source": "Heat Syndrome",
+      "target": "bitter_gourd_barley_water_chrysanthemum_tea_green_vegetables_mung_bean_soup._avoid:_alcohol_greasy_fried_food_sweets."
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Extreme Heat or Extreme Cold",
+      "target": "professional_medical_emergency_care"
+    },
+    {
+      "relation": "WESTERN_CORRELATE",
+      "source": "Extreme Heat or Extreme Cold",
+      "target": "medical_emergency:_severe_dehydration_sepsis_end-stage_organ_disease_critical_illness._seek_professional_care_immediately."
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Dampness Accumulation / Cold",
+      "target": "resolve_dampness_e.g._ping_wei_san_barley"
+    },
+    {
+      "relation": "DIET_THERAPY",
+      "source": "Dampness Accumulation / Cold",
+      "target": "barley_job's_tears_corn_silk_tea_adzuki_beans_cardamom_fennel._avoid:_dairy_sugar_wheat_cold_raw_food._exercise_is_critical."
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Heart/Lung Fire or Phlegm",
+      "target": "clear_heart_fire_transform_phlegm"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Heart/Lung Qi/Yin Deficiency",
+      "target": "nourish_heart_and_lung"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Spleen/Stomach Weakness",
+      "target": "tonify_middle_jiao"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Liver Fire / Damp-Heat",
+      "target": "clear_liver_fire_drain_damp-heat"
+    },
+    {
+      "relation": "WESTERN_CORRELATE",
+      "source": "Liver Fire / Damp-Heat",
+      "target": "liver_gallbladder_dysfunction_hepatitis_cholecystitis_hypertension_migraine"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Liver Blood Deficiency",
+      "target": "nourish_liver_blood"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Kidney Essence/Yang Deficiency",
+      "target": "tonify_kidney_yang_essence"
+    },
+    {
+      "relation": "WESTERN_CORRELATE",
+      "source": "Kidney Essence/Yang Deficiency",
+      "target": "adrenal_fatigue_chronic_kidney_disease_osteoporosis_hormonal_imbalance_premature_aging"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Kidney Damp-Heat / Lower Jiao Dampness",
+      "target": "clear_lower_jiao_damp-heat"
+    },
+    {
+      "relation": "INDICATES",
+      "source": "compound_swollen_toothmark",
+      "target": "severe_spleen_qi_deficiency_with_dampness"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Severe Spleen Qi Deficiency with Dampness",
+      "target": "shen_ling_bai_zhu_san_ginseng_poria_atractylodes._diet:_barley_yam_lotus_seed._avoid_cold_raw_greasy_foods."
+    },
+    {
+      "relation": "INDICATES",
+      "source": "compound_toothmark_yellow",
+      "target": "spleen_deficiency_with_damp-heat"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Spleen Deficiency with Damp-Heat",
+      "target": "lian_po_yin_first_clear_damp-heat_then_si_jun_zi_tang_strengthen_spleen._diet:_bitter_melon_barley_water._avoid_sweets_alcohol."
+    },
+    {
+      "relation": "INDICATES",
+      "source": "compound_red_cracked",
+      "target": "advanced_yin_deficiency_with_heat"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Advanced Yin Deficiency with Heat",
+      "target": "zeng_ye_tang_+_liu_wei_di_huang_wan._diet:_pear_tremella_soup_sesame_tofu._hydrate_frequently._avoid_spicy_fried_foods."
+    },
+    {
+      "relation": "INDICATES",
+      "source": "compound_purple_white",
+      "target": "blood_stasis_with_cold_congealing"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Blood Stasis with Cold Congealing",
+      "target": "dang_gui_si_ni_tang._diet:_warm_ginger_food_cinnamon._warm_foot_soaks._avoid_all_cold_raw_foods."
+    },
+    {
+      "relation": "INDICATES",
+      "source": "compound_redspots_yellow",
+      "target": "heat_toxins_with_damp-heat"
+    },
+    {
+      "relation": "TREATED_BY",
+      "source": "Heat Toxins with Damp-Heat",
+      "target": "wu_wei_xiao_du_yin._diet:_dandelion_tea_green_bean_soup._avoid_alcohol_fried_food_red_meat_entirely."
+    }
+  ]
+}
